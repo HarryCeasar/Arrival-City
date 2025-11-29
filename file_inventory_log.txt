@@ -1,0 +1,478 @@
+文件盘点日志 (File Inventory Log)
+========================================
+
+📁 data_process (根目录)
+    📄 Day1栅格要素化.ipynb
+    📄 Grid_100m_Static.gpkg
+    📄 Step1显示所有目录和文件信息.ipynb
+    📄 Step2栅格要素化.ipynb
+    📄 Step3(在y_crime运行)筛选大湾区内地9市的刑事判决初审文书.ipynb
+    📄 Step4(在y_crime运行)用LLM提取案件时间地点.ipynb
+    📄 Step5计算关税暴露度.ipynb
+    📄 Step6将刑事案件和关税暴露度分配到栅格.ipynb
+
+        📁 2016年县级/
+            📄 2016年县级.cpg
+            📄 2016年县级.dbf
+            📄 2016年县级.prj
+            📄 2016年县级.sbn
+            📄 2016年县级.sbx
+            📄 2016年县级.shp
+    > [SHP] 正在读取: 2016年县级.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+     地名     区划码    县级     县级码  县级类     地级     地级码  地级类      省级     省级码  省级类   曾用名    备注 ENG_NAME VAR_NAME    code NAME_3 VAR_NAME3   GID_3    TYPE_3      NAME_2      VAR_NAME2   GID_2           TYPE_2     NAME_1    VAR_NAME1   GID_1              TYPE_1  year      geometry
+0   西沙区  460301   西沙区  460301  市辖区    三沙市  460300  地级市     海南省  460000    省  None  None    Xisha   Xī shā  460301  Xisha    Xī shā  460301  District  Sansha\r\n        Sān shā  460030  Prefecture City     Hainan      Hǎi Nán  460000            Province  2016  MultiPolygon
+1   南沙区  460302   南沙区  460302  市辖区    三沙市  460300  地级市     海南省  460000    省  None  None   Nansha  Nán shā  460302  Xisha    Xī shā  460301  District  Sansha\r\n        Sān shā  460030  Prefecture City     Hainan      Hǎi Nán  460000            Province  2016  MultiPolygon
+2  阿巴嘎旗  152522  阿巴嘎旗  152522    旗  锡林郭勒盟  152500    盟  内蒙古自治区  150000  自治区  None  None    Abaga  Ā Bā Gǎ  152522  Abaga   Ā Bā Gǎ  152522   Banner​  Xilinguole  Xī Lín Guō Lè  152500          League​  Neimenggu  Nèi Měng Gǔ  150000  Autonomous Region​  2016       Polygon
+
+            📄 2016年县级.shp.xml
+            📄 2016年县级.shx
+
+        📁 2016年地级/
+            📄 2016年地级.cpg
+            📄 2016年地级.dbf
+            📄 2016年地级.prj
+            📄 2016年地级.sbn
+            📄 2016年地级.sbx
+            📄 2016年地级.shp
+    > [SHP] 正在读取: 2016年地级.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+          地名     区划码         地级     地级码  地级类        省级     省级码  省级类          ENG_NAME    code               VAR_NAME            NAME_2              VAR_NAME2   GID_2                 TYPE_2    NAME_1  VAR_NAME1   GID_1             TYPE_1  year      geometry
+0  阿坝藏族羌族自治州  513200  阿坝藏族羌族自治州  513200  自治州       四川省  510000    省  Abazangzuqiangzu  513200  ā Bà Zàng Zú Qiāng Zú  Abazangzuqiangzu  ā Bà Zàng Zú Qiāng Zú  513200  Autonomous Prefecture   Sichuan   Sì Chuān  510000           Province  2016  MultiPolygon
+1      阿克苏地区  652900      阿克苏地区  652900   地区  新疆维吾尔自治区  650000  自治区             Akesu  652900                ā Kè Sū             Akesu                ā Kè Sū  652900             Prefecture  Xinjiang  Xīn Jiāng  650000  Autonomous Region  2016       Polygon
+2       阿拉尔市  659002        不统计       0  不统计  新疆维吾尔自治区  650000  自治区             Alaer  659002                ā Lā ěr              NULL                   NULL       0                   NULL  Xinjiang  Xīn Jiāng  650000  Autonomous Region  2016       Polygon
+
+            📄 2016年地级.shp.xml
+            📄 2016年地级.shx
+
+        📁 2020_city_constract_bound/
+            📄 2015年全国建成区数据产品.cpg
+            📄 2015年全国建成区数据产品.dbf
+            📄 2015年全国建成区数据产品.prj
+            📄 2015年全国建成区数据产品.sbn
+            📄 2015年全国建成区数据产品.sbx
+            📄 2015年全国建成区数据产品.shp
+    > [SHP] 正在读取: 2015年全国建成区数据产品.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+   OBJECTID_1  OBJECTID        City_1         Area  Shape_Leng  Shape_Area      geometry
+0           1         1  Urban_110100  1815.352602   72.937714    0.191294  MultiPolygon
+1           2         2  Urban_120100  1158.784554   22.521412    0.120713  MultiPolygon
+2           3         3  Urban_130100   438.174380    8.298673    0.044965  MultiPolygon
+
+            📄 2015年全国建成区数据产品.shp.xml
+            📄 2015年全国建成区数据产品.shx
+            📄 2020年全国城区范围成果.CPG
+            📄 2020年全国城区范围成果.dbf
+            📄 2020年全国城区范围成果.prj
+            📄 2020年全国城区范围成果.sbn
+            📄 2020年全国城区范围成果.sbx
+            📄 2020年全国城区范围成果.shp
+    > [SHP] 正在读取: 2020年全国城区范围成果.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+           CITY   Shape_Leng    Shape_Area      geometry
+0  Urban_460300    14.282806  1.935493e+06       Polygon
+1  Urban_110100  1369.840700  2.230209e+09  MultiPolygon
+2  Urban_120100  1344.049532  1.654642e+09  MultiPolygon
+
+            📄 2020年全国城区范围成果.shp.xml
+            📄 2020年全国城区范围成果.shx
+
+        📁 UV_2018/
+            📄 PRD_UB_UV_2018_agg_100.tif
+    > [TIF] 正在读取: PRD_UB_UV_2018_agg_100.tif
+    > 像元值域 (Band 1): [-2147483647, 100] (NoData值: -2147483647.0)
+
+            📄 PRD_UB_UV_2018_agg_100.tif.aux.xml
+
+📁 data_process (根目录)
+    📄 file_inventory_log.txt
+
+            📁 停车场服务/
+                📄 停车场_属性表.xls
+                📄 停车场_点.dbf
+                📄 停车场_点.prj
+                📄 停车场_点.sbn
+                📄 停车场_点.sbx
+                📄 停车场_点.shp
+    > [SHP] 正在读取: 停车场_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+          NAME  KIND     WGS_Lon    WGS_Lat geometry
+0          停车场  4101  117.309586  31.846429    Point
+1        地下停车场  4101  117.288453  31.862820    Point
+2  天洋新世纪大酒店停车场  4101  117.355578  32.945487    Point
+
+                📄 停车场_点.shx
+
+            📁 公交站点/
+                📄 公交站_点.dbf
+                📄 公交站_点.prj
+                📄 公交站_点.sbn
+                📄 公交站_点.sbx
+                📄 公交站_点.shp
+    > [SHP] 正在读取: 公交站_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+    NAME  KIND     WGS_Lon    WGS_Lat geometry
+0    欣和街  808B  116.325287  39.783533    Point
+1  西红门西站  808B  116.324977  39.781250    Point
+2  站前环岛东  808B  116.328708  39.721176    Point
+
+                📄 公交站_点.shx
+
+            📁 公司、服务区、公测等等信息/
+                📄 公司、服务区、公测等等信息.dbf
+                📄 公司、服务区、公测等等信息.prj
+                📄 公司、服务区、公测等等信息.sbn
+                📄 公司、服务区、公测等等信息.sbx
+                📄 公司、服务区、公测等等信息.shp
+    > [SHP] 正在读取: 公司、服务区、公测等等信息.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+         NAME  KIND     WGS_Lon    WGS_Lat geometry
+0      九华山服务区  8380  117.934951  30.592194    Point
+1  九华山服务区－加油站  4082  117.935000  30.592894    Point
+2    合肥丰源雷克萨斯  4300  117.347550  31.894938    Point
+
+                📄 公司、服务区、公测等等信息.shx
+
+            📁 公园/
+                📄 公园_属性表.xls
+                📄 公园_点.dbf
+                📄 公园_点.prj
+                📄 公园_点.sbn
+                📄 公园_点.sbx
+                📄 公园_点.shp
+    > [SHP] 正在读取: 公园_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+    NAME  KIND     WGS_Lon    WGS_Lat geometry
+0  九莲塘公园  7300  118.375003  31.329575    Point
+1  张公山公园  7300  117.334377  32.926415    Point
+2   环城公园  7300  117.293774  31.863922    Point
+
+                📄 公园_点.shx
+
+            📁 医疗服务/
+                📄 医疗_点.dbf
+                📄 医疗_点.prj
+                📄 医疗_点.sbn
+                📄 医疗_点.sbx
+                📄 医疗_点.shp
+    > [SHP] 正在读取: 医疗_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+         NAME  KIND     WGS_Lon    WGS_Lat geometry
+0  新阳社区卫生服务中心  7280  126.610343  45.758630    Point
+1   郑庆海中医内科诊所  7280  126.645386  45.787578    Point
+2        儿童医院  7200  126.619435  45.777625    Point
+
+                📄 医疗_点.shx
+
+            📁 学校教育/
+                📄 学校_点.dbf
+                📄 学校_点.prj
+                📄 学校_点.sbn
+                📄 学校_点.sbx
+                📄 学校_点.shp
+    > [SHP] 正在读取: 学校_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+      NAME  KIND     WGS_Lon    WGS_Lat geometry
+0    天乐幼儿园  A701  117.202959  31.638606    Point
+1  太和县沙河小学  A702  115.607680  33.142236    Point
+2  焦陂镇三和小学  A702  115.759483  32.706396    Point
+
+                📄 学校_点.shx
+
+            📁 宾馆酒店/
+                📄 宾馆酒店_点.dbf
+                📄 宾馆酒店_点.prj
+                📄 宾馆酒店_点.sbn
+                📄 宾馆酒店_点.sbx
+                📄 宾馆酒店_点.shp
+    > [SHP] 正在读取: 宾馆酒店_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+         NAME  KIND    WGS_Lat     WGS_Lon geometry
+0        家园宾馆  5380  31.886494  117.293647    Point
+1  万锦快捷宾馆大东门店  5380  31.866619  117.296737    Point
+2        通达宾馆  5380  31.833951  117.294459    Point
+
+                📄 宾馆酒店_点.shx
+
+            📁 收费站服务/
+                📄 收费站_属性表.xls
+                📄 收费站_点.dbf
+                📄 收费站_点.prj
+                📄 收费站_点.sbn
+                📄 收费站_点.sbx
+                📄 收费站_点.shp
+    > [SHP] 正在读取: 收费站_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+     NAME  KIND     WGS_Lon    WGS_Lat geometry
+0  芜湖东收费站  8400  118.473097  31.376124    Point
+1   颍上收费站  8400  116.326251  32.655119    Point
+2   吴庄收费站  8400  118.311335  32.130949    Point
+
+                📄 收费站_点.shp.xml
+                📄 收费站_点.shx
+
+            📁 政府机构/
+                📄 政府机构_点.dbf
+                📄 政府机构_点.prj
+                📄 政府机构_点.sbn
+                📄 政府机构_点.sbx
+                📄 政府机构_点.shp
+    > [SHP] 正在读取: 政府机构_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+          NAME  KIND     WGS_Lon    WGS_lat geometry
+0      霍邱县乌龙镇委  7080  116.041846  32.010452    Point
+1    岳西县五河镇纪检委  7080  116.203522  30.818678    Point
+2  无为县工商局公平交易局  7080  117.896352  31.312475    Point
+
+                📄 政府机构_点.shx
+
+            📁 村驻地/
+                📄 村驻地_点.dbf
+                📄 村驻地_点.prj
+                📄 村驻地_点.sbn
+                📄 村驻地_点.sbx
+                📄 村驻地_点.shp
+    > [SHP] 正在读取: 村驻地_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+  NAME  KIND     WGS_Lon    WGS_Lat geometry
+0  柳新屋  BB80  116.351648  29.781317    Point
+1  周元垄  BB80  116.362749  29.771552    Point
+2   东冲  BB80  118.554114  31.743167    Point
+
+                📄 村驻地_点.shx
+
+            📁 药店药房/
+                📄 药店_点.dbf
+                📄 药店_点.prj
+                📄 药店_点.sbn
+                📄 药店_点.sbx
+                📄 药店_点.shp
+    > [SHP] 正在读取: 药店_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+        NAME  KIND     WGS_Lon    WGS_Lat geometry
+0  新站区百仁堂大药房  2800  117.288740  31.894426    Point
+1    达仁堂中西药房  2800  115.616045  33.155517    Point
+2       益康药房  2800  116.954664  31.049309    Point
+
+                📄 药店_点.shx
+
+            📁 银行服务/
+                📄 银行_点.dbf
+                📄 银行_点.prj
+                📄 银行_点.sbn
+                📄 银行_点.sbx
+                📄 银行_点.shp
+    > [SHP] 正在读取: 银行_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+               NAME  KIND     WGS_Lon    WGS_Lat geometry
+0        中国人民银行涡阳支行  A180  116.211786  33.510174    Point
+1  霍邱县农村信用合作联社宋店信用社  A191  116.234692  32.196415    Point
+2        九龙邮政支局邮政储蓄  A18B  115.509232  32.966074    Point
+
+                📄 银行_点.shx
+
+            📁 镇驻地/
+                📄 镇_属性表.xls
+                📄 镇_点.dbf
+                📄 镇_点.prj
+                📄 镇_点.sbn
+                📄 镇_点.sbx
+                📄 镇_点.shp
+    > [SHP] 正在读取: 镇_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+   NAME  KIND     WGS_Lon    WGS_lat geometry
+0  栏杆集镇  BB84  117.815371  31.979445    Point
+1   路口乡  BB84  117.517547  31.952391    Point
+2   磨店乡  BB84  117.375323  31.944357    Point
+
+                📄 镇_点.shx
+
+            📁 餐饮服务/
+                📄 餐饮_点.dbf
+                📄 餐饮_点.prj
+                📄 餐饮_点.sbn
+                📄 餐饮_点.sbx
+                📄 餐饮_点.shp
+    > [SHP] 正在读取: 餐饮_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+      NAME  KIND    WGS_Lat     WGS_Lon geometry
+0     徽州菜馆  1380  31.783656  117.301900    Point
+1  重庆过江龙火锅  1380  33.178478  115.618683    Point
+2   小河湾土菜馆  1380  30.542941  117.048692    Point
+
+                📄 餐饮_点.shx
+
+            📁 高楼大厦/
+                📄 高楼大厦_属性表.xls
+                📄 高楼大厦_点.dbf
+                📄 高楼大厦_点.prj
+                📄 高楼大厦_点.sbn
+                📄 高楼大厦_点.sbx
+                📄 高楼大厦_点.shp
+    > [SHP] 正在读取: 高楼大厦_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+     NAME  KIND     WGS_Lon    WGS_Lat geometry
+0    城市华庭  AF00  117.276324  31.853206    Point
+1  劳动保障大厦  AF00  117.813049  30.926843    Point
+2   安贝尔大厦  AF00  117.282770  31.815979    Point
+
+                📄 高楼大厦_点.shx
+
+            📁 高速出入口/
+                📄 出入口_点.dbf
+                📄 出入口_点.prj
+                📄 出入口_点.sbn
+                📄 出入口_点.sbx
+                📄 出入口_点.shp
+    > [SHP] 正在读取: 出入口_点.shp
+    > 属性表预览 (前3行, 'geometry' 已缩略):
+    NAME  KIND     WGS_Lon    WGS_Lat geometry
+0   东至出口  8301  117.004958  30.084151    Point
+1  太平湖出口  8301  117.968712  30.322758    Point
+2     入口  8302  117.904061  30.392708    Point
+
+                📄 出入口_点.shx
+
+    📁 mod_public_service/
+        📄 dataverse_files.zip
+
+📁 data_process (根目录)
+    📄 price_mpg.gph
+    📄 stata-mcp-0.3.5.vsix
+    📄 test.do
+
+        📁 raw_data/
+            📄 2016_gd9_county_tariff_exposure.csv
+    > [CSV] 正在读取: 2016_gd9_county_tariff_exposure.csv
+    > 数据预览 (前3行):
+        县级码   县级   地级   省级       县级总金额  list1_contrib  list2_contrib  list3_low_contrib  list3_high_contrib  tariff_exposure_1  tariff_exposure_2  tariff_exposure_3  tariff_exposure_4  US_tariff_exposure_1  US_tariff_exposure_2  US_tariff_exposure_3  US_tariff_exposure_4
+0  441225.0  封开县  肇庆市  广东省  19022856.0       0.000000       0.006659           0.097336            0.243341           0.000000           0.006659           0.103996           0.250000              0.000000              0.000000              0.007395              0.018487
+1  441224.0  怀集县  肇庆市  广东省  71315840.0       0.000131       0.009311           0.092647            0.231617           0.000131           0.009443           0.102089           0.241059              0.000002              0.000002              0.020633              0.051581
+2  441226.0  德庆县  肇庆市  广东省  66511959.0       0.003377       0.008368           0.091632            0.229080           0.003377           0.011745           0.103377           0.240826              0.000000              0.000000              0.017404              0.043510
+
+            📄 2016_gd9_county_tax_share.csv
+    > [CSV] 正在读取: 2016_gd9_county_tax_share.csv
+    > 数据预览 (前3行):
+        县级码   县级   地级   省级      税号编码                  税号中文          总金额         县级总金额  县内税号金额份额
+0  440103.0  荔湾区  广州市  广东省  89012011         载重量≤10万吨的成品油船  365678993.0  2.482011e+09  0.147332
+1  440103.0  荔湾区  广州市  广东省  84151021  制冷≤4000大卡/时分体窗式或壁式空调  346962408.0  2.482011e+09  0.139791
+2  440103.0  荔湾区  广州市  广东省  89019080       其他机动货运船舶及客货兼运船舶  300000000.0  2.482011e+09  0.120870
+
+            📄 2016_gd9_exports.csv
+    > [CSV] 正在读取: 2016_gd9_exports.csv
+    > 数据预览 (前3行):
+           hgid    年份 进口或出口      税号编码              税号中文       金额        企业编码            企业名称 起运国或目的国                 贸易方式          经度         纬度    省       省代码 省类型    市       市代码  市类型    县       县代码  县类型
+0  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器   1009.0  4423962040  广州市义鑫进出口贸易有限公司      文莱  除一般贸易及加工贸易外合计（代码修正）  113.259104  23.131839  广东省  440000.0   省  广州市  440100.0  地级市  越秀区  440104.0  市辖区
+1  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器  12500.0  4404164AD5     珠海市完基贸易有限公司     乌干达                 一般贸易  113.571687  22.273730  广东省  440000.0   省  珠海市  440400.0  地级市  香洲区  440402.0  市辖区
+2  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器   2500.0  4401966742  广东世能电力设备集团有限公司     乌干达                 一般贸易  113.051581  23.027313  广东省  440000.0   省  佛山市  440600.0  地级市  禅城区  440604.0  市辖区
+
+            📄 2016hg_coord.csv
+    > [CSV] 正在读取: 2016hg_coord.csv
+    > 数据预览 (前3行):
+           hgid    年份 进口或出口      税号编码              税号中文        金额        企业编码            企业名称 起运国或目的国  贸易方式          经度         纬度    省       省代码 省类型    市       市代码  市类型    县       县代码  县类型
+0  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器   68700.0  3720962835      莱芜褔德机器有限公司     乌克兰  一般贸易  117.654156  36.203238  山东省  370000.0   省  济南市  370100.0  地级市  莱芜区  370116.0  市辖区
+1  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器   68506.0  3204967485  常州金纬挤出机械制造有限公司     乌克兰  一般贸易  119.422231  31.458240  江苏省  320000.0   省  常州市  320400.0  地级市  溧阳市  320481.0  县级市
+2  2.016000e+11  2016    出口  84778000  其他橡胶或塑料及其产品的加工机器  148321.0  3301910069     中国电子进出口浙江公司     乌克兰  一般贸易  120.121422  30.280627  浙江省  330000.0   省  杭州市  330100.0  地级市  西湖区  330106.0  市辖区
+
+            📄 tariff_lists.xlsx
+    > [XLSX] 正在读取: tariff_lists.xlsx
+    > 包含 6 个Sheet: ['美国新3000亿清单20190813', 'Sheet4', 'tariff_34B', 'tariff_16B', 'tariff_200B', 'Sheet3']
+    --- 预览 Sheet: '美国新3000亿清单20190813' (前3行) ---
+   不带点号的美国税号  是否为新增加征产品       加征时间       美国商品编码  Unnamed: 4                                                                                                                      英文商品描述
+0    3047510        NaN 2019-12-15  0304.75.10          NaN                        Frozen Alaska pollack fillets, skinned, in blocks weighing over 4.5 kg, to be minced, ground or cut 
+1    3047550        NaN 2019-12-15  0304.75.50          NaN                                                                       Fillets, frozen, of Alaska pollock, other than above 
+2    3049410        NaN 2019-12-15  0304.94.10          NaN  Alaska pollack chilled or frozen fillets,in bulk or in immediate containers weighing with their contents over 6.8 kg each 
+
+    --- 预览 Sheet: 'Sheet4' (前3行) ---
+   Unnamed: 0           Unnamed: 1     Unnamed: 2                                                                                                                               Unnamed: 3 Unnamed: 4
+0         NaN                 加征时间           商品编码                                                                                                                                     商品描述       加征税率
+1         NaN  2019-09-01 00:00:00  4901.99.0010   TEXTBOOKS                                                                                                                                      0.1
+2         NaN  2019-09-01 00:00:00  4901.99.0020        NEWSPAPERS, JOURNALS AND PERIODICALS, BOUND OTHERWISE THAN IN PAPER, AND SETS OF NEWSPAPERS, JOURNALS OR PERIODICALS OF MORE THAN         0.1
+
+    --- 预览 Sheet: 'tariff_34B' (前3行) ---
+       美国编码                                                                 商品描述（英文）           商品描述（中文版，仅供参考）
+0  28459000  Isotopes not in heading 2844 and their compounds other than heavy water  不包括2844号的同位素及其化合物，而不是重水
+1  40113000               New pneumatic tires, of rubber, of a kind used on aircraft       新型气动轮胎，橡胶，用于飞机上的一种
+2  40121300         Retreaded pneumatic tires, of rubber, of a kind used on aircraft       翻新轮胎，橡胶轮胎，用于飞机上的一种
+
+    --- 预览 Sheet: 'tariff_16B' (前3行) ---
+       美国编码                                                                                                                                 商品描述（英文）                                   商品描述（中文版，仅供参考）
+0  27101930            Lubricating oils, w/or w/o additives, fr. petro oils and bitumin minerals (o/than crude) or preps. 70%+ by wt. fr. petro oils  润滑油、含或不含添加剂，来自石油和沥青提取物(非原油)或来自70%以上（以重量计）石油的预制剂
+1  27101935  Lubricating greases from petro oil/bitum min/70%+ by wt. fr. petro. oils but n/o 10% by wt. of fatty acid salts animal/vegetable origin              来自石油/沥青的润滑油， 含70％以上石油，但不含10%动植物脂肪酸盐
+2  27101940        Lubricating greases from petro oil/bitum min/70%+ by wt. fr. petro. oils > 10% by wt. of fatty acid salts animal/vegetable origin             来自石油/沥青的润滑油， 含70％以上石油，但含大于10%动植物脂肪酸盐
+
+    --- 预览 Sheet: 'tariff_200B' (前3行) ---
+       美国编码                                              商品描述（英文）    商品描述（中文版，仅供参考）                         Unnamed: 3
+0  02032920           Frozen retail cuts of meat of swine, nesoi           冷冻零售切割猪肉  可协助查询中国与全球各国进出口贸易关税、加征税率、反倾销反补贴税率
+1  02032940  Frozen meat of swine, other than retail cuts, nesoi   除冷冻零售切割猪肉以外的冷冻猪肉                    联系微信号：dianjieda
+2  02061000     Edible offal of bovine animals, fresh or chilled        新鲜或冷藏的牛食用内脏                                NaN
+
+    --- 预览 Sheet: 'Sheet3' (前3行) ---
+   Unnamed: 0         Unnamed: 1 Unnamed: 2 Unnamed: 3 Unnamed: 4 Unnamed: 5
+0         NaN                NaN        NaN        NaN        NaN        NaN
+1         NaN  美国对中国加征关税清单及执行时间表        NaN        NaN        NaN        NaN
+2         NaN                 序号       加征清单        NaN       加征时间        加征率
+
+
+    📁 y_crime/
+        📄 BaiduMap案件地理编码.ipynb
+        📄 Baidu_error_samples_with_text.csv
+    > [CSV] 正在读取: Baidu_error_samples_with_text.csv
+    > 数据预览 (前3行):
+   case_row_index        case_number city county    incident_location    案由                                     error_message                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                judgement_full_text                                                    raw_response
+0            9155  （2016）粤1323刑初433号  NaN    惠东县  XX县XX道XX居委XX路X号一楼房屋  开设赌场  Baidu API status 1: Internal Service Error:无相关结果                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         广东省惠东县人民法院刑 事 判 决 书（2016）粤1323刑初433号公诉机关惠东县人民检察院。被告人李某甲，女，1974年2月1日出生，汉族，小学文化，户籍所在地：XXXXXXX区XXXX村**楼****号，护照号码MXXX21（3）。因涉嫌赌博罪，于2012年5月13日被抓获，14日被刑事拘留，同年6月1日被XX县公安局取保候审，2016年1月22日被XX县公安局监视居住。惠东县人民检察院以惠东检诉刑诉（2016）276号起诉书指控被告人李某甲犯开设赌场罪，于2016年3月31日向本院提起公诉。经审查，案件事实清楚，证据充分，被告人对指控的犯罪事实没有异议并同意适用简易程序，本院依法适用简易程序，实行独任审判，公开开庭审理了本案。惠东县人民检察院指派代理检察员温某甲出庭支持公诉，被告人李某甲到庭参加诉讼。现已审理终结。惠东县人民检察院指控：2012年2月份开始，被告人李某甲在其租住的位于XX县XX道XX居委XX路X号一楼房屋内，提供三张麻将台供他人赌博，并从每张麻将台抽水100元。2012年5月13日23时许，公安机关在上述出租屋抓获李某甲以及15名参赌人员，当场缴获麻将机2台、麻将4副及赌资人民币392700元。惠东县人民检察院向法庭提供了相关的证据，认为被告人李某甲提供场所、赌具供他人赌博，其行为触犯了《中华人民共和国刑法》第三百零三条第二款之规定，犯罪事实清楚，证据确实、充分，应当以开设赌场罪追究其刑事责任。请依法判处。上述事实，被告人在开庭审理过程中亦无异议，并有公诉机关提供的以下证据证明：1、受案登记表和立案决定书，证实了案件的来源及公安机关合法启动本案的侦查程序。2、抓获经过证明，证明抓获被告人及参赌人员的时间和地点。3、现场勘验检查工作记录及现场照片，证明案发的地点以及被查获的赌具。4、扣押清单，证明公安机关在该案的赌博现场扣押麻将台二台、麻将四副、现金人民币392700元。并经被告人李某甲及参赌人员张某双、曾某连、温某乙定等人签名确认。5、参赌人员的证言，参赌人员黄某娣、郑某娟、陈某甲、张某双、陈桂某、古某芳、曾某连、郭某芳、陈某乙钦、温某乙定等人的证言与公诉机关所指控事实基本一致。证实位于XX县XX道XX居委XX路X号一楼房屋内的麻将赌场是李某甲开设。并证明他们十多人与李某甲在赌博现场被公安机关查获。6、被告人的供述，被告人李某甲的供述与公诉机关指控被告人的犯罪事实相一致。供认该麻将赌博场所是其开设。7、香港居民身份证，证实被告人李某甲的出生日期及户籍身份情况。上述证据均经过法庭的示证和质证，本院予以采信。本院认为，被告人李某甲提供场所和赌具供他人赌博，其行为已构成开设赌场罪。公诉机关指控被告人的犯罪事实清楚，证据确实、充分，罪名成立，本院予以支持。视被告人李某甲归案后如实供述自己罪行，并当庭认罪、悔罪，可以从轻处罚。鉴于被告人认罪悔罪态度好，开设的赌场并非典型的赌博场所，情节较轻，符合缓刑适用条件，可依法适用缓刑。依照《中华人民共和国刑法》第三百零三条第二款、第七十二条、第七十三条、第五十二条、第五十三条以及《最高人民法院关于适用财产刑若干问题的规定》第五条之规定，判决如下：被告人李某甲犯开设赌场罪，判处有期徒刑一年，缓刑一年，并处罚金人民币二万元（已缴纳一万元）。（缓刑考验期限，从判决确定之日起计算。）如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向惠州市中级人民法院提出上诉。书面上诉的，应交上诉状正本一份，副本二份。审判长　　何伟强二〇一六年四月十九日书记员　　李英明附相关法律条文：《中华人民共和国刑法》第三百零三条第二款开设赌场的，处三年以下有期徒刑、拘役或者管制，并处罚金；情节严重的，处三年以上十年以下有期徒刑，并处罚金。第七十二条对于被判处拘役、三年以下有期徒刑的犯罪分子，同时符合下列条件的，可以宣告缓刑，对其中不满十八周岁的人、怀孕的妇女和已满七十五周岁的人，应当宣告缓刑：（一）犯罪情节较轻；（二）有悔罪表现；（三）没有再犯罪的危险；（四）宣告缓刑对所居住社区没有重大不良影响。宣告缓刑，可以根据犯罪情况，同时禁止犯罪分子在缓刑考验期限内从事特定活动，进入特定区域、场所，接触特定的人。被宣告缓刑的犯罪分子，如果被判处附加刑，附加刑仍须执行。第七十三条拘役的缓刑考验期限为原判刑期以上一年以下，但是不能少于二个月。有期徒刑的缓刑考验期限为原判刑期以上五年以下，但是不能少于一年。缓刑考验期限，从判决确定之日起计算。第五十二条判处罚金，应当根据犯罪情节决定罚金数额。第五十三条罚金在判决指定的期限内一次或者分期缴纳。期满不缴纳的，强制缴纳。对于不能全部缴纳罚金的，人民法院在任何时候发现被执行人有可以执行的财产，应当随时追缴。如果由于遭遇不能抗拒的灾祸缴纳确实有困难的，可以酌情减少或者免除。《最高人民法院关于适用财产刑若干问题的规定》第五条刑法第五十三条规定的“判决指定的期限”应当在判决书中予以确定；“判决指定的期限”应为从判决发生法律效力第二日起最长不超过三个月。 来源：百度搜索“马克数据网”  {"status":1,"msg":"Internal Service Error:无相关结果","results":[]}
+1            9991  （2016）粤1322刑初446号  NaN    博罗县     G324线909KM＋200M处  交通肇事  Baidu API status 1: Internal Service Error:无相关结果                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     广东省博罗县人民法院刑 事 判 决 书（2016）粤1322刑初446号公诉机关博罗县人民检察院。被告人关某，男，汉族，初中文化，户籍所在地：广东省深圳市福田区。因涉嫌交通肇事罪，于2016年1月24日被博罗县公安局刑事拘留，经博罗县人民检察院批准，同年2月5日由博罗县公安局执行逮捕。现羁押于博罗县看守所。博罗县人民检察院以博检公诉刑诉（2016）323号起诉书指控被告人关某犯交通肇事罪，于2016年4月6日向本院提起公诉。本院依法组成合议庭，公开开庭审理了本案。博罗县人民检察院指派检察员刘某出庭支持公诉，被告人关某到庭参加了诉讼。现已审理终结。公诉机关指控，2016年1月23日17时45分许，被告人关某驾驶粤L×××××号小型普通客车从广州往惠州方向行驶，当车行至G324线909KM＋200M处右转弯时，与同方向由被害人陆某甲驾驶的粤A×××××号二轮摩托车发生碰撞，造成陆某甲当场死亡及车辆损坏的重大交通事故。事故发生后，关某立即报警，并在现场等待公安民警前来处理。经认定，关某应负事故主要责任，陆某甲应负事故次要责任。公诉机关就上述指控的事实提供了相关证据，认为被告人关某的行为已构成交通肇事罪。被告人有自首情节，建议对被告人判处一年六个月以上二年六个月以下有期徒刑。被告人关某对公诉机关指控的犯罪事实、罪名以及提出的量刑建议均无异议，并称双方已在庭外自愿达成和解并取得书面谅解，请求从轻处罚。经审理查明，2016年1月23日17时45分许，被告人关某驾驶粤L×××××号小型普通客车从广州往惠州方向行驶，当车行至G324线909KM＋200M处右转弯时，与同方向由被害人陆某甲驾驶的粤A×××××号二轮摩托车发生碰撞，造成陆某甲当场死亡及车辆损坏的重大交通事故。事故发生后，关某立即报警，并在现场等待公安民警前来处理。经博罗县公安局交通警察大队认定，关某应负事故主要责任，陆某甲应负事故次要责任。另查明，被害人陆某甲家属与被告人家属庭外自愿达成和解协议，被告人亲属积极协助处理死者后事并尽力作出经济赔偿，现请求法庭对被告人关某从宽处理，判处缓刑。上述事实，被告人关某在开庭审理过程中亦无异议，并有公诉机关提交，且经法庭质证、认证的下列证据予以证实：1、警情信息表及受案登记表，证实公安机关接到关某使用手机号码150××××9888对本次事故的报案后到场勘查，并依法对本案予以立案侦查。2、人口信息、驾驶人信息查询结果，证实关某取得机动车驾驶证，准驾车型为A2E，在犯案时已达到完全刑事责任年龄。3、到案经过，证实事故发生后，关某立即报警，并在现场等待公安民警前来处理，具有自首情节。4、被告人的供述及辩解被告人关某供认，2016年1月23日17时40分许，其驾驶粤L×××××号小型普通客车从广州增城往惠州方向行驶，行至江口村路段时，其打了右转灯准备右转入永宁圩一五金厂时，一辆从增城方向往惠州方面行驶同方向的二轮摩托车向其车行驶过来，其立刻刹车，其车右前门与摩托车车主的头发生碰撞，然后下车看伤者有血立即扶他坐起来，当时车主已经昏迷不醒，其立即就用手机150××××9888报警，并在现场等待交警和救护车过来，后经医生检查说车主已死亡，而其被福田交警中队带走调查。其是粤L×××××号小型普通客车的车主，车辆有购买商业险与交强险。5、证人证言证人陆某丙的证言，证实其于2016年1月23日晚上22时左右接到舅舅钟某乙的电话称，弟弟陆某甲因驾驶摩托车发生交通事故而死亡。证人钟某乙的证言，证实其于2016年1月23日晚上20时左右打通外甥陆某丙的电话时，交警部门民警告知其陆某甲发生交通事故。6、酒精检测和现场检测报告书，证实公安机关依法对关某进行现场酒精测试，酒精含量为0mg／100ml。并对其尿液样本现场进行甲基安非他明、氯胺酮、海洛因试剂检测，结果呈阴性。7、道路交通事故现场勘查笔录，证实案发现场位于博罗县××线××＋200M处。8、死亡医学证明，证实陆某甲因颅脑损伤而死亡。9、道路交通事故认定书，证实经博罗县公安局交通警察大队认定，关某应负该事故主要责任，陆某甲应负该事故次要责任。10、痕迹鉴定书，经广东华标痕迹司法鉴定所鉴定证实，事故前，粤A×××××（套牌）二轮摩托车与粤L×××××号小型普通客车的转向系、制动系、照明及信号装置、行驶系的技术状况均符合安全技术标准。11、公证书、谅解书、被害人陆某甲家属的身份证复印件，证实被害人陆某甲家属与被告人家属庭外达成和解协议，被告人亲属积极协助处理死者后事并尽力作出经济赔偿，现请求法院对被告人关某从宽处理，判处缓刑。本院认为，被告人关某交通安全意识淡薄，违反交通管理法规，因而发生致一人死亡的重大交通事故，且负事故主要责任，其行为已构成交通肇事罪。据此，公诉机关指控被告人所犯的罪名成立，本院予以支持。鉴于被告人在事故发生后主动向公安机关报警，并在现场等候公安交警部门处理，属自首，且归案后如实供述自己的犯罪事实，依法可从轻处罚。另，被告人家属积极赔偿被害方的经济损失，取得被害方的书面谅解，依法可从轻处罚。故公诉机关提出对被告人的量刑建议，予以适当调整。本院根据被告人的犯罪情节、犯罪性质、认罪态度、社会危害后果，赔偿及和解情况，依法从轻处罚，适用缓刑。依照《中华人民共和国刑法》第一百三十三条、第六十一条、第六十七条第一款、第七十二条、第七十三条之规定，判决如下：被告人关某犯交通肇事罪，判处拘役五个月，缓刑七个月（缓刑考验期限，从判决确定之日起计算）。如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向惠州市中级人民法院提出上诉。书面上诉的，应当提交上诉状正本一份，副本二份。审　判　长　　周子雄审　判　员　　邓建新人民陪审员　　沈琪冰二〇一六年四月二十七日书　记　员　　曾文珍附：相关法律条文《中华人民共和国刑法》第一百三十三条违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役；交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑；因逃逸致人死亡的，处七年以上有期徒刑。第六十一条对于犯罪分子决定刑罚的时候，应当根据犯罪的事实、犯罪的性质、情节和对于社会的危害程度，依照本法的有关规定判处。第六十七条犯罪以后自动投案，如实供述自己的罪行的，是自首。对于自首的犯罪分子，可以从轻或者减轻处罚。其中，犯罪较轻的，可以免除处罚。被采取强制措施的犯罪嫌疑人、被告人和正在服刑的罪犯，如实供述司法机关还未掌握的本人其他罪行的，以自首论。犯罪嫌疑人虽不具有前两款规定的自首情节，但是如实供述自己罪行的，可以从轻处罚；因其如实供述自己罪行，避免特别严重后果发生的，可以减轻处罚。第七十二条对于被判处拘役、三年以下有期徒刑的犯罪分子，同时符合下列条件的，可以宣告缓刑，对其中不满十八周岁的人、怀孕的妇女和已满七十五周岁的人，应当宣告缓刑：（一）犯罪情节较轻；（二）有悔罪表现；（三）没有再犯罪的危险；（四）宣告缓刑对所居住社区没有重大不良影响。宣告缓刑，可以根据犯罪情况，同时禁止犯罪分子在缓刑考验期限内从事特定活动，进入特定区域、场所，接触特定的人。被宣告缓刑的犯罪分子，如果被判处附加刑，附加刑仍须执行。第七十三条拘役的缓刑考验期限为原判刑期以上一年以下，但是不能少于二个月。有期徒刑的缓刑考验期限为原判刑期以上五年以下，但是不能少于一年。缓刑考验期限，从判决确定之日起计算。《中华人民共和国刑事诉讼法》第二百七十九条对于达成和解协议的案件，公安机关可以向人民检察院提出从宽处理的建议。人民检察院可以向人民法院提出从宽处罚的建议；对于犯罪情节轻微，不需要判处刑罚的，可以作出不起诉的决定。人民法院可以依法对被告人从宽处罚。 来源：百度“马 克 数据网”  {"status":1,"msg":"Internal Service Error:无相关结果","results":[]}
+2           16608  （2016）粤1322刑初340号  NaN    博罗县            Y493线2KM处  交通肇事  Baidu API status 1: Internal Service Error:无相关结果  广东省博罗县人民法院刑 事 附 带 民 事 判 决 书（2016）粤1322刑初340号公诉机关博罗县人民检察院。附带民事诉讼原告人毕某，男，1988年3月1日出生，住重庆市梁平县，系死者谭某2的丈夫。附带民事诉讼原告人王某，女，1967年1月7日出生，住址同上，系死者谭某2的母亲。附带民事诉讼原告人谭某1，男1966年7月15日出生，住址同上，系死者谭某2的父亲。附带民事诉讼原告人杨某，女，1949年12月23日出生，住重庆市梁平县，系死者徐某4的母亲。附带民事诉讼原告人徐某3，男，1943年9月10日出生，住址同上，系死者徐某4的父亲。附带民事诉讼原告人龙某，女，1979年3月25日出生，住址同上，系死者徐某4的妻子。附带民事诉讼原告人徐某1。附带民事诉讼原告人徐某2。附带民事诉讼原告人徐某1、徐某2的法定代理人龙某，住址同上。上述原告人的委托代理人欧阳开方，广东商达律师事务所律师。被告人叶云，男，1980年6月23日出生，汉族，小学文化，户籍所在地：四川省广安市广安区。因涉嫌交通肇事罪，于2015年12月29日被抓获，同年12月30日被博罗县公安局刑事拘留，经博罗县人民检察院批准，同年1月8日由博罗县公安局执行逮捕。现羁押于博罗县看守所。辩护人周伟军，广东鸿园律师事务所律师。博罗县人民检察院以博检刑诉博检公诉刑诉（2016）218号起诉书指控被告人叶云犯交通肇事罪，于2016年3月11日向本院提起公诉。在诉讼过程中，附带民事诉讼原告人毕某等人向本院提起附带民事诉讼。本院依法组成合议庭，公开开庭审理了本案。博罗县人民检察院指派检察员梁海娟出庭支持公诉，附带民事诉讼原告人毕某、龙某及原告方的委托代理人欧阳开方，被告人叶云及其辩护人周伟军到庭参加了诉讼。现已审理终结。公诉机关指控，2015年12月29日18时30分许，被告人叶云无证驾驶粤Ｌ×××××号轻型普通货车，搭乘被害人徐某4、谭某2、傅某均、毕某沿Y493线由博罗县龙溪镇横巷村往银岗村方向行驶，当车行驶至Y493线2KM处时，叶云不慎将该货车驶出路外掉进鱼塘，造成徐某4、谭某2溺水死亡及车辆损坏的重大交通事故。经事故责任认定，叶云应负事故全部责任，傅某均、毕某、徐某4、谭某2不负事故责任。公诉机关就上述指控的事实提供了相关证据，认为被告人叶云的行为已构成交通肇事罪。鉴于被告人无证驾驶，未赔偿被害人家属损失，有自首情节，建议对被告人判处四年六个月以上六年以下有期徒刑。附带民事诉讼原告人毕某等人的诉讼请求：一、判令被告人叶云赔偿毕某、王某、谭某1因谭某2死亡造成的各项损失共779035元，其中丧葬费32395元、死亡赔偿金244912元、被扶养人生活费401728元、精神抚慰金100000元；二、判令被告人叶云赔偿杨某、徐某3、龙某、徐某1、徐某2因徐某4死亡造成的各项损失共668559.8元，其中丧葬费32395元、死亡赔偿金244912元、被扶养人生活费291252.8元、精神损害抚慰金10000元。并提交人口登记卡等证据。被告人叶云对公诉机关指控的犯罪事实、罪名无异议，但认为量刑建议刑期过重，希望判处三年以下有期徒刑。辩称，其愿意赔偿受害人家属损失，但没有那么多钱。辩护人周伟军的辩护意见是，对公诉机关指控被告人犯交通肇事罪无异议。被告人有从轻处罚情节：有自首情节，可从轻、减轻处罚；犯罪后能如实供述犯罪事实；家庭困难，案发后仍积极与被害人家属调解。希望对被告人从轻、减轻处罚。经审理查明，2015年12月29日18时30分许，被告人叶云无证驾驶粤Ｌ×××××号轻型普通货车，搭乘被害人徐某4、谭某2、傅某均、毕某沿Y493线由博罗县龙溪镇横巷村往银岗村方向行驶，当车行驶至Y493线2KM处时，叶云不慎将该货车驶出路外掉进鱼塘，造成徐某4、谭某2溺水死亡及车辆损坏的重大交通事故。经事故责任认定，叶云应负事故全部责任，傅某均、毕某、徐某4、谭某2不负事故责任。毕某、王某、谭某1因谭某2死亡造成损失丧葬费32395元；杨某、徐某3、龙某、徐某1、徐某2因徐某4死亡造成损失丧葬费32395元。上述事实，被告人叶云在开庭审理过程中亦无异议，并有公诉机关提交，且经法庭质证、认证的下列证据予以证实：1、警情信息表及受案登记表，证实公安机关接到群众用187××××1903的电话报案后，依法对本案立案侦查。2、道路交通事故现场勘查笔录、现场图及照片，证实本案现场在Y493线2KM处（博罗县龙溪镇路段）。3、情况说明，证实事故后，交警致电给报案的187××××1903机主，其称当时是路过，没有看见事故发生，只是帮在现场的人报警。4、证人证言证人傅某均、毕某的证言，证实2015年12月29日18时30分许，老板叶云驾驶粤Ｌ×××××号普通货车搭载毕某、傅某均、谭某2、徐某4去吃饭，经过事故地点的鱼塘时，货车掉进了鱼塘，傅某均、毕某、叶云爬上了岸，而徐某4、谭某2被水溺死。上岸后，各人的手机全部浸水，不能拨打，叶云就拦了一群众帮忙报警。叶云与其二人在现场等待处理。5、被告人供述及辩解被告人叶云供认，2015年12月29日18时30分度，其驾驶粤Ｌ×××××号轻型普通货车搭载谭某2、徐某4、毕某、傅某军四个工人沿Y493线往银岗方向行驶，行至事故地点时，因避让一条小狗，车辆冲进了路边一鱼塘。其和毕某、傅某军爬上岸，而谭某2、徐某4被水溺死。其上岸后，看见房东林镇办并叫他帮忙报警，其等人在现场等待处理。6、到案经过，证实事故发生后，叶云、傅某均、毕某爬上鱼塘岸边，因三人的手机均掉进鱼塘，故请求过路的群众帮忙报警。公安民警接报后赶到现场，在现场将叶云带回博罗县交警大队审讯，叶云如实供认了犯罪事实。7、道路交通事故认定书，证实叶云无机动车驾驶证驾驶机动车在没有交通信号的道路上，未在确保安全、畅通的原则下通行，对事故的发生存在全部过错，应负事故的全部责任。8、死亡证明书，证实谭某2、徐某4于2015年12月29日死亡。9、人口信息，证实被告人叶云在犯罪时已达到完全刑事责任年龄。10、机动车信息，证实被告人叶云于2012年8月取得准驾车型为C1的驾驶证，该驾驶证在事故发生前已被吊销。本院认为，被告人叶云交通安全意识淡薄，违反交通运输管理法规，因而发生致二人死亡的重大交通事故，且负事故的全部责任，其行为已构成交通肇事罪。据此，公诉机关指控被告人所犯的罪名成立，本院予以支持。鉴于被告人犯罪后自动投案，并如实供述自己的犯罪事实，当庭自愿认罪，属自首，依法可从轻处罚。同时结合被告人无证驾驶、未赔偿被害人家属损失、未取得谅解等情况，依法对被告人予以量刑处罚。公诉机关提出对被告人判处四年六个月以上六年以下有期徒刑的量刑建议，符合相关法律规定，本院予以采纳。对被告人的辩护人提出从轻处罚的辩护意见予以采纳。对被告人提出判处三年以下有期徒刑的量刑意见不予采纳。关于附带民事赔偿的问题。附带民事诉讼原告人毕某、王某、谭某1请求被告人赔偿其因谭某2死亡造成的丧葬费、死亡赔偿金、被扶养人生活费、精神抚慰金，附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2请求被告人赔偿其因徐某4死亡造成的丧葬费、死亡赔偿金、被扶养人生活费、精神损害抚慰金，因死亡赔偿金、被扶养人生活费、精神损害抚慰金均不属于刑事附带民事诉讼的受案范围，对不属于刑事附带民事诉讼受案范围的赔偿项目，本案不予处理，附带民事原告人可另行提起民事诉讼。附带民事诉讼原告人毕某、王某、谭某1，附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2在本案中的损失项目均为丧葬费，数额均为32395元（64790元／年÷2）。附带民事诉讼原告人在本案中的损失由被告人负全部赔偿责任。依照《中华人民共和国刑法》第一百三十三条、第六十一条、第六十七条第一款，《最高人民法院关于适用〈中华人民共和国刑事诉讼法﹥的解释》第一百五十五条第一款、第二款之规定，判决如下：一、被告人叶云犯交通肇事罪，判处有期徒刑四年六个月（刑期从判决执行之日起计算。判决执行以前先行羁押的，羁押一日折抵刑期一日。即自2015年12月29日起至2020年6月28日止）。二、被告人叶云在本判决生效后30日内赔偿谭希希的丧葬费32395元给附带民事诉讼原告人毕某、王某、谭某1；赔偿徐奎的丧葬费32395元给附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2。如果未按判决指定的期间履行给付金钱义务，应当依照《中华人民共和国民事诉讼法》第二百五十三条的规定，加倍支付迟延期间的债务利息。如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向惠州市中级人民法院提出上诉。书面上诉的，应当提交上诉状正本一份，副本二份。审　判　长　　张剑文审　判　员　　陈东宝人民陪审员　　黄石强二〇一六年六月二日书　记　员　　王春茹附：相关法律条文《中华人民共和国刑法》第一百三十三条违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役；交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑；因逃逸致人死亡的，处七年以上有期徒刑。第六十一条对于犯罪分子决定刑罚的时候，应当根据犯罪的事实、犯罪的性质、情节和对于社会的危害程度，依照本法的有关规定判处。第六十七条犯罪以后自动投案，如实供述自己的罪行的，是自首。对于自首的犯罪分子，可以从轻或者减轻处罚。其中，犯罪较轻的，可以免除处罚。被采取强制措施的犯罪嫌疑人、被告人和正在服刑的罪犯，如实供述司法机关还未掌握的本人其他罪行的，以自首论。犯罪嫌疑人虽不具有前两款规定的自首情节，但是如实供述自己罪行的，可以从轻处罚；因其如实供述自己罪行，避免特别严重后果发生的，可以减轻处罚。最高人民法院关于适用《中华人民共和国刑事诉讼法》的解释第一百五十五条对附带民事诉讼作出判决，应当根据犯罪行为造成的物质损失，结合案件具体情况，确定被告人应当赔偿的数额。犯罪行为造成被害人人身损害的，应当赔偿医疗费、护理费、交通费等为治疗和康复支付的合理费用，以及因误工减少的收入。造成被害人残疾的，还应当赔偿残疾生活辅助具费等费用；造成被害人死亡的，还应当赔偿丧葬费等费用。调解达成协议并即时履行完毕的，可以不制作调解书，但应当制作笔录，经双方当事人、审判人员、书记员签名或者盖章后即发生法律效力。第二百五十三条被执行人未按判决、裁定和其他法律文书指定的期间履行给付金钱义务的，应当加倍支付迟延履行期间的债务利息。被执行人未按判决、裁定和其他法律文书指定的期间履行其他义务的，应当支付迟延履行金。广东省博罗县人民法院刑事附带民事判决书（2016）粤1322刑初340号公诉机关博罗县人民检察院。附带民事诉讼原告人毕某，男，1988年3月1日出生，住重庆市梁平县，系死者谭某2的丈夫。附带民事诉讼原告人王某，女，1967年1月7日出生，住址同上，系死者谭某2的母亲。附带民事诉讼原告人谭某1，男1966年7月15日出生，住址同上，系死者谭某2的父亲。附带民事诉讼原告人杨某，女，1949年12月23日出生，住重庆市梁平县，系死者徐某4的母亲。附带民事诉讼原告人徐某3，男，1943年9月10日出生，住址同上，系死者徐某4的父亲。附带民事诉讼原告人龙某，女，1979年3月25日出生，住址同上，系死者徐某4的妻子。附带民事诉讼原告人徐某1。附带民事诉讼原告人徐某2。附带民事诉讼原告人徐某1、徐某2的法定代理人龙某，住址同上。上述原告人的委托代理人欧阳开方，广东商达律师事务所律师。被告人叶云，男，1980年6月23日出生，汉族，小学文化，户籍所在地：四川省广安市广安区。因涉嫌交通肇事罪，于2015年12月29日被抓获，同年12月30日被博罗县公安局刑事拘留，经博罗县人民检察院批准，同年1月8日由博罗县公安局执行逮捕。辩护人周伟军，广东鸿园律师事务所律师。博罗县人民检察院以博检刑诉博检公诉刑诉（2016）218号起诉书指控被告人叶云犯交通肇事罪，于2016年3月11日向本院提起公诉。在诉讼过程中，附带民事诉讼原告人毕某等人向本院提起附带民事诉讼。本院依法组成合议庭，公开开庭审理了本案。博罗县人民检察院指派检察员梁海娟出庭支持公诉，附带民事诉讼原告人毕某、龙某及原告方的委托代理人欧阳开方，被告人叶云及其辩护人周伟军到庭参加了诉讼。现已审理终结。公诉机关指控，2015年12月29日18时30分许，被告人叶云无证驾驶粤Ｌ×××××号轻型普通货车，搭乘被害人徐某4、谭某2、傅某均、毕某沿Y493线由博罗县龙溪镇横巷村往银岗村方向行驶，当车行驶至Y493线2KM处时，叶云不慎将该货车驶出路外掉进鱼塘，造成徐某4、谭某2溺水死亡及车辆损坏的重大交通事故。经事故责任认定，叶云应负事故全部责任，傅某均、毕某、徐某4、谭某2不负事故责任。公诉机关就上述指控的事实提供了相关证据，认为被告人叶云的行为已构成交通肇事罪。鉴于被告人无证驾驶，未赔偿被害人家属损失，有自首情节，建议对被告人判处四年六个月以上六年以下有期徒刑。附带民事诉讼原告人毕某等人的诉讼请求：一、判令被告人叶云赔偿毕某、王某、谭某1因谭某2死亡造成的各项损失共779035元，其中丧葬费32395元、死亡赔偿金244912元、被扶养人生活费401728元、精神抚慰金100000元；二、判令被告人叶云赔偿杨某、徐某3、龙某、徐某1、徐某2因徐某4死亡造成的各项损失共668559.8元，其中丧葬费32395元、死亡赔偿金244912元、被扶养人生活费291252.8元、精神损害抚慰金10000元。并提交人口登记卡等证据。被告人叶云对公诉机关指控的犯罪事实、罪名无异议，但认为量刑建议刑期过重，希望判处三年以下有期徒刑。辩称，其愿意赔偿受害人家属损失，但没有那么多钱。辩护人周伟军的辩护意见是，对公诉机关指控被告人犯交通肇事罪无异议。被告人有从轻处罚情节：有自首情节，可从轻、减轻处罚；犯罪后能如实供述犯罪事实；家庭困难，案发后仍积极与被害人家属调解。希望对被告人从轻、减轻处罚。经审理查明，2015年12月29日18时30分许，被告人叶云无证驾驶粤Ｌ×××××号轻型普通货车，搭乘被害人徐某4、谭某2、傅某均、毕某沿Y493线由博罗县龙溪镇横巷村往银岗村方向行驶，当车行驶至Y493线2KM处时，叶云不慎将该货车驶出路外掉进鱼塘，造成徐某4、谭某2溺水死亡及车辆损坏的重大交通事故。经事故责任认定，叶云应负事故全部责任，傅某均、毕某、徐某4、谭某2不负事故责任。毕某、王某、谭某1因谭某2死亡造成损失丧葬费32395元；杨某、徐某3、龙某、徐某1、徐某2因徐某4死亡造成损失丧葬费32395元。上述事实，被告人叶云在开庭审理过程中亦无异议，并有公诉机关提交，且经法庭质证、认证的下列证据予以证实：1、警情信息表及受案登记表，证实公安机关接到群众用187××××1903的电话报案后，依法对本案立案侦查。2、道路交通事故现场勘查笔录、现场图及照片，证实本案现场在Y493线2KM处（博罗县龙溪镇路段）。3、情况说明，证实事故后，交警致电给报案的187××××1903机主，其称当时是路过，没有看见事故发生，只是帮在现场的人报警。4、证人证言证人傅某均、毕某的证言，证实2015年12月29日18时30分许，老板叶云驾驶粤Ｌ×××××号普通货车搭载毕某、傅某均、谭某2、徐某4去吃饭，经过事故地点的鱼塘时，货车掉进了鱼塘，傅某均、毕某、叶云爬上了岸，而徐某4、谭某2被水溺死。上岸后，各人的手机全部浸水，不能拨打，叶云就拦了一群众帮忙报警。叶云与其二人在现场等待处理。5、被告人供述及辩解被告人叶云供认，2015年12月29日18时30分度，其驾驶粤Ｌ×××××号轻型普通货车搭载谭某2、徐某4、毕某、傅某军四个工人沿Y493线往银岗方向行驶，行至事故地点时，因避让一条小狗，车辆冲进了路边一鱼塘。其和毕某、傅某军爬上岸，而谭某2、徐某4被水溺死。其上岸后，看见房东林镇办并叫他帮忙报警，其等人在现场等待处理。6、到案经过，证实事故发生后，叶云、傅某均、毕某爬上鱼塘岸边，因三人的手机均掉进鱼塘，故请求过路的群众帮忙报警。公安民警接报后赶到现场，在现场将叶云带回博罗县交警大队审讯，叶云如实供认了犯罪事实。7、道路交通事故认定书，证实叶云无机动车驾驶证驾驶机动车在没有交通信号的道路上，未在确保安全、畅通的原则下通行，对事故的发生存在全部过错，应负事故的全部责任。8、死亡证明书，证实谭某2、徐某4于2015年12月29日死亡。9、人口信息，证实被告人叶云在犯罪时已达到完全刑事责任年龄。10、机动车信息，证实被告人叶云于2012年8月取得准驾车型为C1的驾驶证，该驾驶证在事故发生前已被吊销。本院认为，被告人叶云交通安全意识淡薄，违反交通运输管理法规，因而发生致二人死亡的重大交通事故，且负事故的全部责任，其行为已构成交通肇事罪。据此，公诉机关指控被告人所犯的罪名成立，本院予以支持。鉴于被告人犯罪后自动投案，并如实供述自己的犯罪事实，当庭自愿认罪，属自首，依法可从轻处罚。同时结合被告人无证驾驶、未赔偿被害人家属损失、未取得谅解等情况，依法对被告人予以量刑处罚。公诉机关提出对被告人判处四年六个月以上六年以下有期徒刑的量刑建议，符合相关法律规定，本院予以采纳。对被告人的辩护人提出从轻处罚的辩护意见予以采纳。对被告人提出判处三年以下有期徒刑的量刑意见不予采纳。关于附带民事赔偿的问题。附带民事诉讼原告人毕某、王某、谭某1请求被告人赔偿其因谭某2死亡造成的丧葬费、死亡赔偿金、被扶养人生活费、精神抚慰金，附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2请求被告人赔偿其因徐某4死亡造成的丧葬费、死亡赔偿金、被扶养人生活费、精神损害抚慰金，因死亡赔偿金、被扶养人生活费、精神损害抚慰金均不属于刑事附带民事诉讼的受案范围，对不属于刑事附带民事诉讼受案范围的赔偿项目，本案不予处理，附带民事原告人可另行提起民事诉讼。附带民事诉讼原告人毕某、王某、谭某1，附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2在本案中的损失项目均为丧葬费，数额均为32395元（64790元／年÷2）。附带民事诉讼原告人在本案中的损失由被告人负全部赔偿责任。依照《中华人民共和国刑法》第一百三十三条、第六十一条、第六十七条第一款，《最高人民法院关于适用〈中华人民共和国刑事诉讼法﹥的解释》第一百五十五条第一款、第二款之规定，判决如下：一、被告人叶云犯交通肇事罪，判处有期徒刑四年六个月（刑期从判决执行之日起计算。判决执行以前先行羁押的，羁押一日折抵刑期一日。即自2015年12月29日起至2020年6月28日止）。二、被告人叶云在本判决生效后30日内赔偿谭希希的丧葬费32395元给附带民事诉讼原告人毕某、王某、谭某1；赔偿徐奎的丧葬费32395元给附带民事诉讼原告人杨某、徐某3、龙某、徐某1、徐某2。如果未按判决指定的期间履行给付金钱义务，应当依照《中华人民共和国民事诉讼法》第二百五十三条的规定，加倍支付迟延期间的债务利息。如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向惠州市中级人民法院提出上诉。书面上诉的，应当提交上诉状正本一份，副本二份。审判长张剑文审判员陈东宝人民陪审员黄石强二〇一六年六月二日书记员王春茹附：相关法律条文《中华人民共和国刑法》第一百三十三条违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役；交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑；因逃逸致人死亡的，处七年以上有期徒刑。第六十一条对于犯罪分子决定刑罚的时候，应当根据犯罪的事实、犯罪的性质、情节和对于社会的危害程度，依照本法的有关规定判处。第六十七条犯罪以后自动投案，如实供述自己的罪行的，是自首。对于自首的犯罪分子，可以从轻或者减轻处罚。其中，犯罪较轻的，可以免除处罚。被采取强制措施的犯罪嫌疑人、被告人和正在服刑的罪犯，如实供述司法机关还未掌握的本人其他罪行的，以自首论。犯罪嫌疑人虽不具有前两款规定的自首情节，但是如实供述自己罪行的，可以从轻处罚；因其如实供述自己罪行，避免特别严重后果发生的，可以减轻处罚。最高人民法院关于适用《中华人民共和国刑事诉讼法》的解释第一百五十五条对附带民事诉讼作出判决，应当根据犯罪行为造成的物质损失，结合案件具体情况，确定被告人应当赔偿的数额。犯罪行为造成被害人人身损害的，应当赔偿医疗费、护理费、交通费等为治疗和康复支付的合理费用，以及因误工减少的收入。造成被害人残疾的，还应当赔偿残疾生活辅助具费等费用；造成被害人死亡的，还应当赔偿丧葬费等费用。调解达成协议并即时履行完毕的，可以不制作调解书，但应当制作笔录，经双方当事人、审判人员、书记员签名或者盖章后即发生法律效力。第二百五十三条被执行人未按判决、裁定和其他法律文书指定的期间履行给付金钱义务的，应当加倍支付迟延履行期间的债务利息。被执行人未按判决、裁定和其他法律文书指定的期间履行其他义务的，应当支付迟延履行金。 马 克 数 据 网  {"status":1,"msg":"Internal Service Error:无相关结果","results":[]}
+
+        📄 Baidu_geocode_full.csv
+    > [CSV] 正在读取: Baidu_geocode_full.csv
+    > 数据预览 (前3行):
+   case_row_index         case_number     court_name province city county case_reason   incident_time     incident_location victim_names  defendant_index defendant_name defendant_role defendant_gender defendant_id_number defendant_ethnicity defendant_hukou defendant_education defendant_is_jobless defendant_job       detention_date          arrest_date            sentence  sentence_start_date    sentence_end_date  latency_seconds                                                                                                                                           raw_response error       geocode_address geocode_city_param  geocode_lng  geocode_lat  geocode_precise  geocode_confidence  geocode_comprehension geocode_level  error_message
+0               3    （2016）粤0403刑初31号  广东省珠海市斗门区人民法院      广东省  珠海市    斗门区       贩卖毒品罪  2015年8月17日13时许  珠海市××区白藤一路寿星凉茶铺门口的路边          NaN                1             谭某            被告人                男                 ×××                  汉族             ×××                 NaN                  NaN           NaN  2015-08-17 00:00:00  2015-09-17 00:00:00  有期徒刑六个月，并处罚金人民币二千元  2015-08-17 00:00:00  2016-02-16 00:00:00            2.112     {"status":0,"result":{"location":{"lng":113.36499700104625,"lat":22.151537264235694},"precise":1,"confidence":80,"comprehension":35,"level":"餐饮"}}   NaN  珠海市斗门区白藤一路寿星凉茶铺门口的路边                珠海市   113.364997    22.151537                1                  80                     35            餐饮            NaN
+1               1    （2016）粤0403刑初49号     珠海市斗门区人民法院      广东省  珠海市    斗门区       贩卖毒品罪      2015年5月25日       珠海市斗门区井岸镇×××棋牌馆          NaN                1            林某甲            被告人                男                 ×××                  汉族             ×××                 NaN                  NaN           NaN  2015-05-25 00:00:00  2015-06-25 00:00:00  有期徒刑九个月，并处罚金人民币二千元  2015-05-25 00:00:00  2016-02-24 00:00:00            2.353  {"status":0,"result":{"location":{"lng":113.30479569958743,"lat":22.202128163412629},"precise":1,"confidence":70,"comprehension":100,"level":"休闲娱乐"}}   NaN       珠海市斗门区井岸镇×××棋牌馆                珠海市   113.304796    22.202128                1                  70                    100          休闲娱乐            NaN
+2               5  （2015）穗天法刑初字第2006号  广东省广州市天河区人民法院      广东省  广州市    天河区       非法拘禁罪  2014年12月27日4时许       广州市天河区员村西街某酒店门口           徐某                1             梁某            被告人              NaN                 NaN                 NaN         黑龙江省通河县                 NaN                  NaN           NaN  2015-02-12 00:00:00  2015-02-12 00:00:00              有期徒刑一年  2015-02-12 00:00:00  2016-02-11 00:00:00            2.268    {"status":0,"result":{"location":{"lng":113.35794728102897,"lat":23.119653173298926},"precise":0,"confidence":30,"comprehension":100,"level":"道路"}}   NaN       广州市天河区员村西街某酒店门口                广州市   113.357947    23.119653                0                  30                    100            道路            NaN
+
+        📄 Baidu_geocode_full_errors.csv
+    > [CSV] 正在读取: Baidu_geocode_full_errors.csv
+    > 数据预览 (前3行):
+   case_row_index        case_number  court_name province city county case_reason                incident_time                                            incident_location          victim_names  defendant_index defendant_name defendant_role defendant_gender defendant_id_number defendant_ethnicity defendant_hukou defendant_education defendant_is_jobless defendant_job       detention_date          arrest_date             sentence  sentence_start_date    sentence_end_date  latency_seconds                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              raw_response error                 error_message
+0              11  （2015）中二法刑二初字第66号   中山市第二人民法院      广东省  中山市    NaN         抢夺罪                          NaN                                                          NaN  刘某,虞某,叶某,胡某,涂某,黄某,余某                1            杨德山            被告人                男             ×××5610                  汉族      广西壮族自治区兴业县                初中文化                  NaN            农民  2014-05-13 00:00:00  2014-06-20 00:00:00    有期徒刑二年八个月，并处罚金六千元  2014-05-13 00:00:00  2017-01-12 00:00:00            2.295                                                                                                 {\n  "case_number": "（2015）中二法刑二初字第66号",\n  "court_name": "中山市第二人民法院",\n  "court_location": {"province": "广东省", "city": "中山市", "county": null},\n  "case_info": {"case_reason": "抢夺罪", "incident_time": null, "incident_location": null},\n  "victim_names": ["刘某", "虞某", "叶某", "胡某", "涂某", "黄某", "余某"],\n  "defendants": [\n    {\n      "name": "杨德山",\n      "role": "被告人",\n      "gender": "男",\n      "id_number": "×××5610",\n      "ethnicity": "汉族",\n      "hukou": "广西壮族自治区兴业县",\n      "education": "初中文化",\n      "is_jobless": null,\n      "job": "农民",\n      "detention_date": "2014年5月13日",\n      "arrest_date": "2014年6月20日",\n      "sentence": "有期徒刑二年八个月，并处罚金六千元",\n      "sentence_start_date": "2014年5月13日",\n      "sentence_end_date": "2017年1月12日"\n    },\n    {\n      "name": "杨合旺",\n      "role": "被告人",\n      "gender": "男",\n      "id_number": "×××5614",\n      "ethnicity": "汉族",\n      "hukou": "广西壮族自治区兴业县",\n      "education": "初中文化",\n      "is_jobless": null,\n      "job": "农民",\n      "detention_date": "2014年5月14日",\n      "arrest_date": "2014年6月20日",\n      "sentence": "有期徒刑二年六个月，并处罚金五千元",\n      "sentence_start_date": "2014年5月14日",\n      "sentence_end_date": "2016年11月13日"\n    }\n  ]\n}   NaN          incident_location 缺失
+1              15   （2016）粤0403刑初43号  珠海市斗门区人民法院      广东省  珠海市    斗门区     容留他人吸毒罪     2015年10月3日、10月15日和10月18日  珠海市斗门区井岸镇新堂村购买到毒品后，再一起回到被告人曹某的住处珠海市斗门区井岸镇北澳长亨200号301房配套的车房内                   NaN                1             曹某            被告人                男                 ×××                  汉族             ×××                初中文化                    是            无业  2015-10-22 00:00:00  2015-11-20 00:00:00  拘役三个月十六日，并处罚金人民币二千元  2015-10-22 00:00:00  2016-02-06 00:00:00            2.480                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ```json\n{\n  "case_number": "（2016）粤0403刑初43号",\n  "court_name": "珠海市斗门区人民法院",\n  "court_location": {"province": "广东省", "city": "珠海市", "county": "斗门区"},\n  "case_info": {"case_reason": "容留他人吸毒罪", "incident_time": "2015年10月3日、10月15日和10月18日", "incident_location": "珠海市斗门区井岸镇新堂村购买到毒品后，再一起回到被告人曹某的住处珠海市斗门区井岸镇北澳长亨200号301房配套的车房内"},\n  "victim_names": [],\n  "defendants": [\n    {\n      "name": "曹某",\n      "role": "被告人",\n      "gender": "男",\n      "id_number": "×××",\n      "ethnicity": "汉族",\n      "hukou": "×××",\n      "education": "初中文化",\n      "is_jobless": "是",\n      "job": "无业",\n      "detention_date": "2015年10月22日",\n      "arrest_date": "2015年11月20日",\n      "sentence": "拘役三个月十六日，并处罚金人民币二千元",\n      "sentence_start_date": "2015年10月22日",\n      "sentence_end_date": "2016年2月6日"\n    }\n  ]\n}\n```   NaN  incident_location 包含多个地点，已跳过
+2              17   （2016）粤0403刑初63号  珠海市斗门区人民法院      广东省  珠海市    斗门区         盗窃罪  2015年8月3日12时许,2015年9月1日16时许             珠海市斗门区井岸镇黄金村牌坊直入马路路段约一公里处,珠海市斗门区井岸镇西埔村水果街×××商铺门口                罗某甲,周某                1             黄某            被告人                男                 ×××                  壮族             ×××                初中文化                  NaN           NaN  2015-10-12 00:00:00  2015-11-13 00:00:00   有期徒刑七个月，并处罚金人民币三千元  2015-10-12 00:00:00  2016-05-11 00:00:00            2.840  ```json\n{\n  "case_number": "（2016）粤0403刑初63号",\n  "court_name": "珠海市斗门区人民法院",\n  "court_location": {\n    "province": "广东省",\n    "city": "珠海市",\n    "county": "斗门区"\n  },\n  "case_info": {\n    "case_reason": "盗窃罪",\n    "incident_time": "2015年8月3日12时许,2015年9月1日16时许",\n    "incident_location": "珠海市斗门区井岸镇黄金村牌坊直入马路路段约一公里处,珠海市斗门区井岸镇西埔村水果街×××商铺门口"\n  },\n  "victim_names": [\n    "罗某甲",\n    "周某"\n  ],\n  "defendants": [\n    {\n      "name": "黄某",\n      "role": "被告人",\n      "gender": "男",\n      "id_number": "×××",\n      "ethnicity": "壮族",\n      "hukou": "×××",\n      "education": "初中文化",\n      "is_jobless": null,\n      "job": null,\n      "detention_date": "2015年10月12日",\n      "arrest_date": "2015年11月13日",\n      "sentence": "有期徒刑七个月，并处罚金人民币三千元",\n      "sentence_start_date": "2015年10月12日",\n      "sentence_end_date": "2016年5月11日"\n    },\n    {\n      "name": "冀某",\n      "role": "被告人",\n      "gender": "男",\n      "id_number": "×××",\n      "ethnicity": "汉族",\n      "hukou": "×××",\n      "education": "初中文化",\n      "is_jobless": null,\n      "job": null,\n      "detention_date": "2015年10月12日",\n      "arrest_date": "2015年11月13日",\n      "sentence": "有期徒刑六个月，并处罚金人民币三千元",\n      "sentence_start_date": "2015年10月12日",\n      "sentence_end_date": "2016年4月11日"\n    }\n  ]\n}\n```   NaN  incident_location 包含多个地点，已跳过
+
+        📄 Baidu_geocode_full_errors.csv.bak
+        📄 LLM_案件时间地点_ERRORS.csv
+    > [CSV] 正在读取: LLM_案件时间地点_ERRORS.csv
+    > 数据预览 (前3行):
+   case_row_index  raw_response  latency_seconds    error
+0              46           NaN              NaN  全文缺失或为空
+1              64           NaN              NaN  全文缺失或为空
+2             496           NaN              NaN  全文缺失或为空
+
+        📄 LLM_案件时间地点_STRUCT.csv
+    > [CSV] 正在读取: LLM_案件时间地点_STRUCT.csv
+    > ❗️ 读取CSV失败: Error tokenizing data. C error: Expected 28 fields in line 266126, saw 29
+
+
+        📄 chn_pop_2017_CN_100m_R2025A_v1.tif
+    > [TIF] 正在读取: chn_pop_2017_CN_100m_R2025A_v1.tif
+    > 像元值域 (Band 1): [-99999.0, 2002.95263671875] (NoData值: -99999.0)
+
+        📄 【原始数据存于百度网盘】2016-2020年裁判文书网全量数据.txt
+        📄 案件类型编码4_一审初审_大湾区_合并.csv
+    > [CSV] 正在读取: 案件类型编码4_一审初审_大湾区_合并.csv
+    > 数据预览 (前3行):
+                                                                                                            原始链接                案号                       案件名称          法院 所属地区  案件类型  案件类型编码                 来源 审理程序        裁判日期        公开日期  当事人             案由                                                    法律依据                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        全文 匹配市名称 匹配县名称     地级码  县级码 匹配层级  匹配来源
+0  https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=074c55413b6a4fffb49a17597feeed2d  （2016）粤0305刑初50号  朱桥星盗窃罪一审一审公诉案件适用简易程序刑事判决书  深圳市南山区人民法院  深圳市  刑事案件       4  www.macrodatas.cn   一审  2016-01-28  2016-03-10   朱某             盗窃                 《中华人民共和国刑法》：第二百六十四条，第二百六十四条，第五十二条，第五十三条                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           广东省深圳市南山区人民法院刑 事 判 决 书（2016）粤0305刑初50号公诉机关广东省深圳市南山区人民检察院。被告人朱某。因本案于2015年9月30日被抓获，次日被刑事拘留，2015年10月28日被逮捕，现羁押于深圳市南山区看守所。深圳市南山区人民检察院以深南检刑诉（2016）13号起诉书指控被告人朱某犯盗窃罪，于2016年1月18日向本院提起公诉。本院依法适用简易程序，实行独任审判，公开开庭审理了本案。深圳市南山区人民检察院指派检察员左海霞出庭支持公诉，被告人朱某到庭参加诉讼。本案现已审理终结。公诉机关指控：2015年9月11日18时30分许，被告人朱某在深圳市南山区华联花园8栋一单元楼下，将被害人李某停放在此处的台铃牌电动自行车一辆盗走并变卖。经鉴定，该电动自行车价值人民币3135元。2015年9月13日17时许，被告人朱某在深圳市南山区创业路现代城华庭停车场的自行车停放处，将被害人陈某乙停放在此处的绿色电动自行车一辆盗走并变卖。2015年9月30日凌晨，朱某伙同吴某、陈某甲、“小黑鬼”（后三入均另案处理）到深圳市南山区南园商业街世纪网吧楼下，见被害人翟某的一辆电动自行车停放在此处，便由朱某、“小黑鬼”望风，吴某、陈某甲用液压钳剪断该车车锁后盗走。随后，民警在深圳市南山区欢乐颂附近的护栏旁缴获该车。2015年9月30日，朱某被民警抓获。经鉴定，该被盗电动自行车价值人民币2192元。公诉机关并向本院提交深南检量建（2016）74号量刑建议书，考虑被告人朱某的认罪态度及其中一辆被盗车辆已返还被害人等情节，建议对其判处一年以下有期徒刑或拘役，并处罚金。上述事实，被告人朱某在开庭审理中亦无异议，并有被盗电动车照片；受案登记表，立案登记表，被告入的身份信息，刑事判决书，抓获经过、情况说明、购车发票等；证人陈某甲、吴某、邱某的证言；被害入翟某、李某、陈某乙的陈述；被告人朱某的供述与辩解；深价鉴（2015）14014号和深价鉴（2015）13877号鉴定书；现场勘查记录及照片，证人对被告人的辨认笔录；监控录像光盘壹张等业经查证属实的证据证实，足以认定。本院认为，被告人朱某以非法占有为目的，多次秘密窃取他人财物，数额较大，其行为已构成盗窃罪。公诉机关指控的犯罪事实清楚，证据确实充分，指控罪名成立。被告人朱某认罪态度较好，且已缴回其中一辆被盗车辆，本院依法对其予以从轻处罚，并综合考虑其犯罪次数、涉案金额等，依照《中华人民共和国刑法》第二百六十四条、第五十二条、第五十三条之规定，判决如下：被告人朱某犯盗窃罪，判处有期徒刑七个月，并处罚金人民币一千元。（刑期从判决执行之日起计算，判决执行以前先行羁押的，羁押一日折抵刑期一日，即自2015年9月30日起执行至2016年4月29日止；罚金自本判决生效之日起十日内向本院缴纳，上缴国库。）如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向广东省深圳市中级人民法院提出上诉。书面上诉的，应交上诉状正本一份，副本二份。审判员　华　瑜二〇一六年一月二十八日书记员　王雅丽附相关法律条文：《中华人民共和国刑法》第二百六十四条盗窃公私财物，数额较大的，或者多次盗窃、入户盗窃、携带凶器盗窃、扒窃的，处三年以下有期徒刑、拘役或者管制，并处或者单处罚金；数额巨大或者有其他严重情节的，处三年以上十年以下有期徒刑，并处罚金；数额特别巨大或者有其他特别严重情节的，处十年以上有期徒刑或者无期徒刑，并处罚金或者没收财产。第五十二条判处罚金，应当根据犯罪情节决定罚金数额。第五十三条罚金在判决指定的期限内一次或者分期缴纳。期满不缴纳的，强制缴纳。对于不能全部缴纳罚金的，人民法院在任何时候发现被执行人有可以执行的财产，应当随时追缴。如果由于遭遇不能抗拒的灾祸缴纳确实有困难的，可以酌情减少或者免除。 更多数据：搜索“马克数据网”来源：www.macrodatas.cn   深圳市   NaN  440300  NaN    市  所属地区
+1  https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=bfab83ca2d3f453e88a429ccc7a68622  （2016）粤0403刑初49号    林某甲走私、贩卖、运输、制造毒品一审刑事判决书  珠海市斗门区人民法院  珠海市  刑事案件       4  www.macrodatas.cn   一审  2016-01-26  2016-06-11  NaN            NaN  《中华人民共和国刑法》：第三百四十七条第一款，第三百五十六条，第六十七条第一款，第六十七条第一款，第六十四条  广东省珠海市斗门区人民法院刑 事 判 决 书（2016）粤0403刑初49号公诉机关珠海市斗门区人民检察院。被告人林某甲，男，汉族，户籍所在地×××，公民身份号码×××。因犯贩卖毒品罪、容留他人吸毒罪于2014年8月14日被本院判处拘役九个月，并处罚金人民币三千元。因本案于2015年5月25日被羁押，同日被刑事拘留，同年6月25日被逮捕。现押于珠海市第二看守所。珠海市斗门区人民检察院以珠斗检公诉科刑诉（2016）32号起诉书指控被告人林某甲犯贩卖毒品罪，于2016年1月8日向本院提起公诉。本院依法适用简易程序，实行独任审判，公开开庭审理了本案。珠海市斗门区人民检察院指派代理检察员刘玲玲出庭支持公诉，被告人林某甲到庭参加了诉讼。本案现已审理终结。公诉机关指控，2015年5月25日9时许，史某（另案处理）电话联系被告人林某甲，要求购买2克甲基苯丙胺（冰毒）。林某甲随即让林某乙（另案处理）帮忙购买200元人民币的甲基苯丙胺。随后，林某乙在珠海市××区白蕉长途汽车站向一名叫“石头”的男子（身份信息不详，在逃）购得一包甲基苯丙胺后交给林某甲。当日16时许，林某甲在珠海市斗门区井岸镇×××棋牌馆将上述毒品以240元人民币的价格贩卖给史某。二人交易完毕后即被公安民警抓获。民警当场从林某甲身上查获人民币250元及作案工具三星牌N7105型手机一台，从史某身上查获一包白色晶体状物质（净重1.29克，经鉴定，检出甲基苯丙胺成分）及林某甲找赎的零钱10元人民币。上述事实，被告人林某甲在开庭审理过程中亦无异议，并有搜查笔录、扣押决定书、扣押笔录、扣押清单及毒品、作案工具照片，证人林某乙、史某、卢某的证言及辨认笔录，被告人林某甲在侦查阶段的供述及辨认笔录，通话记录清单，现场照片，理化检验报告书，刑事判决书，抓获经过，常住人口基本信息表等证据证实，足以认定。本院认为，被告人林某甲明知是毒品，仍结伙贩卖甲基苯丙胺给他人，其行为已构成贩卖毒品罪。公诉机关指控的事实清楚，证据确实充分，罪名成立，予以支持。被告人林某甲曾因犯贩卖毒品罪被判刑，现又犯本罪，是毒品再犯，依法应当从重处罚。被告人林某甲归案后如实供述自己的罪行，且当庭认罪，依法可对其从轻处罚。依照《中华人民共和国刑法》第三百四十七条第一款、第四款，第三百五十六条，第六十七条第三款，第六十四条的规定，判决如下：一、被告人林某甲犯贩卖毒品罪，判处有期徒刑九个月，并处罚金人民币二千元。（刑期从判决执行之日起计算。判决执行以前先行羁押的，羁押一日折抵刑期一日，即自2015年5月25日至2016年2月24日止；罚金自判决发生法律效力之日起三十日内缴纳。）二、缴获的毒品及三星牌N7105型手机一台，予以没收。如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向广东省珠海市中级人民法院提出上诉。书面上诉的，应当提交上诉状正本一份，副本二份。代理审判员　　申诗炜二〇一六年一月二十六日书　记　员　　杜伟娟附：裁判依据法律条文《中华人民共和国刑法》第三百四十七条走私、贩卖、运输、制造毒品，无论数量多少，都应当追究刑事责任，予以刑事处罚。走私、贩卖、运输、制造毒品，有下列情形之一的，处十五年有期徒刑、无期徒刑或者死刑，并处没收财产：（一）走私、贩卖、运输、制造鸦片一千克以上、海洛因或者海洛因五十克以上或者其他毒品数量大的；（二）走私、贩卖、运输、制造毒品集团的首要分子；（三）武装掩护走私、贩卖、运输、制造毒品的；（四）以暴力抗拒检查、拘留、逮捕，情节严重的；（五）参与有组织的国际贩毒活动的。走私、贩卖、运输、制造鸦片二百克以上不满一千克、海洛因或者海洛因十克以上不满五十克或者其他毒品数量较大的，处七年以上有期徒刑，并处罚金。走私、贩卖、运输、制造鸦片不满二百克、海洛因或者海洛因不满十克或者其他少量毒品的，处三年以下有期徒刑、拘役或者管制，并处罚金；情节严重的，处三年以上七年以下有期徒刑，并处罚金。单位犯第二款、第三款、第四款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照各该款的规定处罚。利用、教唆未成年人走私、贩卖、运输、制造毒品，或者向未成年人出售毒品的，从重处罚。对多次走私、贩卖、运输、制造毒品，未经处理的，毒品数量累计计算。第三百五十六条因走私、贩卖、运输、制造、非法持有毒品罪被判过刑，又犯本节规定之罪的，从重处罚。第六十七条犯罪以后自动投案，如实供述自己的罪行的，是自首。对于自首的犯罪分子，可以从轻或者减轻处罚。其中，犯罪较轻的，可以免除处罚。被采取强制措施的犯罪嫌疑人、被告人和正在服刑的罪犯，如实供述司法机关还未掌握的本人其他罪行的，以自首论。犯罪嫌疑人虽不具有前两款规定的自首情节，但是如实供述自己罪行的，可以从轻处罚；因其如实供述自己罪行，避免特别严重后果发生的，可以减轻处罚。第六十四条犯罪分子违法所得的一切财物，应当予以追缴或者责令退赔；对被害人的合法财产，应当及时返还；违禁品和供犯罪所用的本人财物，应当予以没收。没收的财物和罚金，一律上缴国库，不得挪用和自行处理。 更多数据：www.macrodatas.cn   珠海市   NaN  440400  NaN    市  所属地区
+2  https://wenshu.court.gov.cn/website/wenshu/181107ANFZ0BXSK4/index.html?docId=bfe28746d47f4a068608d3bfc8f72216  （2016）粤0403刑初19号     陈某走私、贩卖、运输、制造毒品一审刑事判决书  珠海市斗门区人民法院  珠海市  刑事案件       4  www.macrodatas.cn   一审  2016-01-21  2016-06-11   陈某  走私、贩卖、运输、制造毒品          《中华人民共和国刑法》：第三百四十七条第一款，第六十四条，第六十七条第一款，第六十七条第一款               广东省珠海市斗门区人民法院刑 事 判 决 书（2016）粤0403刑初19号公诉机关珠海市斗门区人民检察院。被告人陈某，绰号“马山仔”，男，汉族，广东省珠海市人，初中文化，无业，户籍所在地广东省珠海市斗门区，公民身份号码×××8175。因吸毒于2015年7月20日被决定行政拘留十二日，同年8月13日被决定行政拘留十五日并社区戒毒三年。因本案于2015年8月31日被羁押，同日被刑事拘留，同年10月7日被逮捕，现押于珠海市第二看守所。珠海市斗门区人民检察院以珠斗检公诉科刑诉（2016）3号起诉书指控被告人陈某犯贩卖毒品罪，于2016年1月4日向本院提起公诉。本院受理后，依法适用简易程序，实行独任审判，公开开庭审理了本案。珠海市斗门区人民检察院指派检察员袁冬华出庭支持公诉，被告人陈某到庭参加了诉讼。本案现已审理终结。公诉机关指控，2015年8月31日11时许，叶某去到田某家中玩，期间想要吸毒。田某遂电话联系被告人陈某要求购买100元的氯胺酮俗称“K粉”，被告人陈某同意。田某便让叶某带100元去找陈某购买。当天15时许，被告人陈某与叶某在珠海市××区××山牌坊附近见面，叶某将100元交给陈某，陈某将一小包氯胺酮交给叶某，交易完成时即被民警抓获。民警当场从叶某身上缴获一小包白色结晶粉末状物质（经鉴定，检出氯胺酮成份，净重0.86克）；从被告人陈某处缴获毒资人民币100元、摩托车一辆及作案工具手机一台。上述事实，被告人陈某在开庭审理过程中亦无异议，并有证人叶某、黄某的证言及辨认笔录，证人田某的证言，被告人陈某的辨认笔录，搜查证，搜查笔录，扣押决定书，扣押清单，扣押笔录，移动电话通话记录清单，现场勘查记录表，现场照片，抓获经过，户籍材料，行政处罚决定书，社区戒毒决定书，现场检测报告书，办案说明，理化检验报告书等证据证实，足以认定。本院认为，被告人陈某违反国家对毒品的管制规定，非法贩卖毒品，其行为已构成贩卖毒品罪。公诉机关指控被告人的犯罪事实清楚，证据确实充分，罪名成立，予以支持。被告人陈某有如下量刑情节：1.归案后如实供述自己的罪行，且当庭认罪，依法可以从轻处罚；2.鉴于本案毒品大部分被及时扣押，没有流入社会，酌情从轻处罚。经查，扣押在案的摩托车一辆并非被告人陈某所有，依法应予发还。根据被告人陈某犯罪的事实、犯罪的性质、情节和对于社会的危害程度，依照《中华人民共和国刑法》第三百四十七条第四款、第六十四条、第六十七条第三款之规定，判决如下：一、被告人陈某犯贩卖毒品罪，判处拘役五个月五日，并处罚金人民币二千元。（刑期从判决执行之日起计算。判决执行以前先行羁押的，羁押一日折抵刑期一日，即自2015年8月31日起至2016年2月4日止。罚金从判决生效之日起三十日内缴纳。）二、缴获的上述毒品及作案工具手机一台，均予以没收。如不服本判决，可在接到判决书的第二日起十日内，通过本院或者直接向广东省珠海市中级人民法院提出上诉。书面上诉的，应当提交上诉状正本一份，副本二份。审判员　　刘满堂二〇一六年一月二十一日书记员　　周圣炜附：裁判依据法律条文《中华人民共和国刑法》第三百四十七条走私、贩卖、运输、制造毒品，无论数量多少，都应当追究刑事责任，予以刑事处罚。走私、贩卖、运输、制造毒品，有下列情形之一的，处十五年有期徒刑、无期徒刑或者死刑，并处没收财产：（一）走私、贩卖、运输、制造鸦片一千克以上、海洛因或者甲基苯丙胺五十克以上或者其他毒品数量大的；（二）走私、贩卖、运输、制造毒品集团的首要分子；（三）武装掩护走私、贩卖、运输、制造毒品的；（四）以暴力抗拒检查、拘留、逮捕，情节严重的；（五）参与有组织的国际贩毒活动的。走私、贩卖、运输、制造鸦片二百克以上不满一千克、海洛因或者甲基苯丙胺十克以上不满五十克或者其他毒品数量较大的，处七年以上有期徒刑，并处罚金。走私、贩卖、运输、制造鸦片不满二百克、海洛因或者甲基苯丙胺不满十克或者其他少量毒品的，处三年以下有期徒刑、拘役或者管制，并处罚金；情节严重的，处三年以上七年以下有期徒刑，并处罚金。单位犯第二款、第三款、第四款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照各该款的规定处罚。利用、教唆未成年人走私、贩卖、运输、制造毒品，或者向未成年人出售毒品的，从重处罚。对多次走私、贩卖、运输、制造毒品，未经处理的，毒品数量累计计算。第六十四条犯罪分子违法所得的一切财物，应当予以追缴或者责令退赔；对被害人的合法财产，应当及时返还；违禁品和供犯罪所用的本人财物，应当予以没收。没收的财物和罚金，一律上缴国库，不得挪用和自行处理。第六十七条犯罪以后自动投案，如实供述自己的罪行的，是自首。对于自首的犯罪分子，可以从轻或者减轻处罚。其中，犯罪较轻的，可以免除处罚。被采取强制措施的犯罪嫌疑人、被告人和正在服刑的罪犯，如实供述司法机关还未掌握的本人其他罪行的，以自首论。犯罪嫌疑人虽不具有前两款规定的自首情节，但是如实供述自己罪行的，可以从轻处罚；因其如实供述自己罪行，避免特别严重后果发生的，可以减轻处罚。 来源：百度搜索“马克数据网”   珠海市   NaN  440400  NaN    市  所属地区
+
+        📄 用LLM提取案件时间地点.ipynb
+        📄 筛选大湾区内地9市的刑事判决初审文书.ipynb
+
+📁 data_process (根目录)
+    📄 显示所有目录和文件信息.ipynb
+
+========================================
+--- [任务完成] 所有文件已扫描和预览完毕 ---
+✅ 成功! 所有输出已同时保存到: /Users/apple/Desktop/ArrivalCity/data_process/file_inventory_log.txt

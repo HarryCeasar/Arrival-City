@@ -1,0 +1,46 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments and local settings
+.venv/
+.env/
+.vscode/
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Large GIS outputs (store elsewhere or fetch on demand)
+Grid_100m_Static.gpkg
+Step6_grid_crime_tariff.gpkg
+*.gpkg
+*.gph
+*.tif
+*.tif.*
+*.shp
+*.shx
+*.dbf
+*.cpg
+*.prj
+*.sbn
+*.sbx
+*.xml
+*.vsix
+
+# Raw data bundles
+boundary/
+mod_public_service/
+x_tariff_explosure/
+y_crime/
+
+# Derived CSV dumps that exceed GitHub limits
+Baidu_geocode_full*.csv
+LLM_*.csv
